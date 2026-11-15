@@ -22,7 +22,7 @@
 <!-- Title Space Mono -->
 <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=24&repeat=false&duration=1&pause=1&color=FFFFFF&width=300&height=40&lines=%F0%9F%9A%80+About+Me" alt="About Me" />
 
-- 🌐 Check out my **[Portfolio](https://mariodimodica-portfolio.web.app/)**
+- 🌐 Check out my **[Portfolio](https://mxo01.github.io/Portfolio/)**
 - 💻 Latest deployed project: **[Aurum](https://aurum-networth.com/)**
 - 🏃‍♂️ Sports enthusiast staying active to maximize daily productivity
 - 📬 Reach out at **mariodimodica.01@gmail.com**
